@@ -19,19 +19,21 @@
 
 <section id="es" lang="es">
 <h1>Política de privacidad de Servergram</h1>
-<p class="muted">Última actualización: 27 de noviembre de 2026</p>
+<p class="muted">Última actualización: 30 de noviembre de 2026</p>
 
-<p>Servergram es una app para Android que te permite administrar tus bots de Telegram Serverless y crear automatizaciones sin programar. Esta política explica qué datos usa la app, para qué y con quién se comparten.</p>
+<p>Servergram es una app para Android que te permite administrar tus bots de Telegram (normales o con Telegram Serverless) y crear automatizaciones sin programar. Esta política explica qué datos usa la app, para qué y con quién se comparten.</p>
 <p>Servergram es un proyecto independiente: no está creado, patrocinado ni aprobado por Telegram.</p>
 
 <h2>1. Datos que guardas en tu teléfono</h2>
 <ul>
-  <li><b>Token de acceso de tu bot</b> (el «CLI access token» de BotFather). Se guarda <b>cifrado</b> en tu teléfono con el almacén de claves de Android. Solo se envía a <code>cloud.telegram.org</code> para administrar tu bot. Nosotros no lo recibimos ni lo guardamos en ningún servidor.</li>
+  <li><b>El token de tu bot</b> (el token normal de BotFather o, si usas Telegram Serverless, su «CLI access token»). Se guarda <b>cifrado</b> en tu teléfono con el almacén de claves de Android. Solo se envía a Telegram (<code>api.telegram.org</code> o <code>cloud.telegram.org</code>) para que funcione tu bot. Nosotros no lo recibimos ni lo guardamos en ningún servidor, y nunca se incluye en las copias de seguridad.</li>
   <li><b>Tus automatizaciones, borradores y ajustes</b> (idioma, tema, etc.). Se quedan en tu teléfono, y en tu propio bot cuando publicas.</li>
+  <li><b>Bots que corren en el teléfono</b> (sin Telegram Serverless). Su código, su base de datos (variables y lo que guarde tu bot) y su configuración se guardan solo en tu teléfono. Los mensajes que recibe tu bot los procesa tu teléfono y no pasan por ningún servidor nuestro.</li>
+  <li><b>Copias de seguridad</b>. Puedes exportar tu bot o una automatización a un archivo (por ejemplo, en Google Drive): el archivo lo guardas tú donde elijas y no incluye el token. Además, si tienes activada la copia de seguridad de Google en tu teléfono, Android puede guardar en tu cuenta de Google las copias automáticas de tus bots, los bots que corren en el teléfono y los ajustes de la app (nunca el token). Puedes desactivarlo en los ajustes de Android.</li>
 </ul>
 
 <h2>2. Comunicación con Telegram</h2>
-<p>La app se conecta a los servidores de Telegram (<code>cloud.telegram.org</code>) para leer y publicar el código de tu bot, configurar su webhook, consultar su base de datos y ejecutar acciones. Esos datos son tuyos y de tu bot, y se tratan según la <a href="https://telegram.org/privacy">política de privacidad de Telegram</a>.</p>
+<p>La app se conecta a los servidores de Telegram (<code>cloud.telegram.org</code> para los bots con Telegram Serverless, y <code>api.telegram.org</code> para los bots que corren en tu teléfono) para leer y publicar el código de tu bot, recibir sus mensajes, configurar su webhook, consultar su base de datos y ejecutar acciones. Si una automatización consulta una dirección de internet que tú configuras, la app se conecta a esa dirección. Esos datos son tuyos y de tu bot, y se tratan según la <a href="https://telegram.org/privacy">política de privacidad de Telegram</a>.</p>
 
 <h2>3. Conexión con el dispositivo (opcional)</h2>
 <p>Si activas «Recibir eventos en este dispositivo», tu bot puede enviar eventos a tu teléfono a través del servicio público <a href="https://ntfy.sh">ntfy.sh</a>. Los eventos viajan <b>cifrados de extremo a extremo</b> (AES-GCM) con una clave que solo conocen tu bot y tu teléfono, así que ntfy.sh no puede leer su contenido. Puedes desactivarlo en cualquier momento en Ajustes.</p>
@@ -54,12 +56,13 @@
 <h2>7. Permisos de la app</h2>
 <ul>
   <li><b>Internet</b>: para hablar con Telegram, AdMob, Google Play y ntfy.sh.</li>
-  <li><b>Notificaciones y servicio en primer plano</b>: para escuchar los eventos de tu bot cuando activas la conexión con el dispositivo.</li>
-  <li><b>Iniciar al encender el teléfono</b>: para retomar esa conexión si la tenías activa.</li>
+  <li><b>Notificaciones y servicio en primer plano</b>: para escuchar los eventos de tu bot cuando activas la conexión con el dispositivo, y para ejecutar en tu teléfono los bots sin Telegram Serverless.</li>
+  <li><b>Iniciar al encender el teléfono</b>: para retomar esas funciones si las tenías activas.</li>
+  <li><b>Ignorar la optimización de batería</b> (solo si lo aceptas): para que Android no detenga esas funciones con la pantalla apagada.</li>
 </ul>
 
 <h2>8. Borrar tus datos</h2>
-<p>Puedes cerrar sesión en la app o desinstalarla: así se borran del teléfono el token, las automatizaciones guardadas y los ajustes. Lo que hayas publicado en tu bot se queda en tu cuenta de Telegram, y puedes borrarlo desde la app o desde BotFather.</p>
+<p>Puedes cerrar sesión en la app o desinstalarla: así se borran del teléfono el token, las automatizaciones guardadas y los ajustes. Al desinstalar también se borran los bots que corren en el teléfono y sus datos (exporta antes una copia si los quieres conservar). Lo que hayas publicado en tu bot se queda en tu cuenta de Telegram, y puedes borrarlo desde la app o desde BotFather.</p>
 
 <h2>9. Menores</h2>
 <p>Servergram no está dirigida a menores de 13 años.</p>
@@ -72,19 +75,21 @@
 
 <section id="en" lang="en">
 <h1>Servergram Privacy Policy</h1>
-<p class="muted">Last updated: November 27, 2026</p>
+<p class="muted">Last updated: November 30, 2026</p>
 
-<p>Servergram is an Android app for managing your Telegram Serverless bots and building automations without code. This policy explains what data the app uses, why, and who it is shared with.</p>
+<p>Servergram is an Android app for managing your Telegram bots (regular ones or Telegram Serverless) and building automations without code. This policy explains what data the app uses, why, and who it is shared with.</p>
 <p>Servergram is an independent project. It is not made, sponsored or endorsed by Telegram.</p>
 
 <h2>1. Data stored on your phone</h2>
 <ul>
-  <li><b>Your bot's access token</b> (the BotFather "CLI access token"). It is stored <b>encrypted</b> on your phone using the Android Keystore. It is only sent to <code>cloud.telegram.org</code> to manage your bot. We never receive it or keep it on any server.</li>
+  <li><b>Your bot's token</b> (the regular BotFather token or, if you use Telegram Serverless, its "CLI access token"). It is stored <b>encrypted</b> on your phone using the Android Keystore. It is only sent to Telegram (<code>api.telegram.org</code> or <code>cloud.telegram.org</code>) so your bot can work. We never receive it or keep it on any server, and it is never included in backups.</li>
   <li><b>Your automations, drafts and settings</b> (language, theme, etc.). They stay on your phone, and in your own bot when you publish.</li>
+  <li><b>Bots that run on your phone</b> (without Telegram Serverless). Their code, database (variables and anything your bot stores) and settings are kept only on your phone. The messages your bot receives are processed by your phone and never go through any server of ours.</li>
+  <li><b>Backups</b>. You can export your bot or an automation to a file (for example, to Google Drive): you keep that file wherever you choose, and it doesn't include the token. Also, if Google backup is turned on in your phone, Android may save in your Google account the automatic backups of your bots, the bots that run on your phone and the app settings (never the token). You can turn this off in Android settings.</li>
 </ul>
 
 <h2>2. Communication with Telegram</h2>
-<p>The app connects to Telegram's servers (<code>cloud.telegram.org</code>) to read and publish your bot's code, set its webhook, query its database and run actions. This data belongs to you and your bot, and is handled under <a href="https://telegram.org/privacy">Telegram's privacy policy</a>.</p>
+<p>The app connects to Telegram's servers (<code>cloud.telegram.org</code> for Telegram Serverless bots, and <code>api.telegram.org</code> for bots that run on your phone) to read and publish your bot's code, receive its messages, set its webhook, query its database and run actions. If an automation calls a web address you set up, the app connects to that address. This data belongs to you and your bot, and is handled under <a href="https://telegram.org/privacy">Telegram's privacy policy</a>.</p>
 
 <h2>3. Device connection (optional)</h2>
 <p>If you turn on "Receive events on this device", your bot can send events to your phone through the public <a href="https://ntfy.sh">ntfy.sh</a> service. Events are <b>end-to-end encrypted</b> (AES-GCM) with a key that only your bot and your phone know, so ntfy.sh cannot read them. You can turn this off at any time in Settings.</p>
@@ -107,12 +112,13 @@
 <h2>7. App permissions</h2>
 <ul>
   <li><b>Internet</b>: to talk to Telegram, AdMob, Google Play and ntfy.sh.</li>
-  <li><b>Notifications and foreground service</b>: to listen for your bot's events when the device connection is on.</li>
-  <li><b>Run at startup</b>: to resume that connection if it was on.</li>
+  <li><b>Notifications and foreground service</b>: to listen for your bot's events when the device connection is on, and to run bots without Telegram Serverless on your phone.</li>
+  <li><b>Run at startup</b>: to resume those features if they were on.</li>
+  <li><b>Ignore battery optimization</b> (only if you accept): so Android doesn't stop those features while the screen is off.</li>
 </ul>
 
 <h2>8. Deleting your data</h2>
-<p>Log out in the app or uninstall it to remove the token, saved automations and settings from your phone. Anything you published to your bot stays in your Telegram account; you can delete it from the app or from BotFather.</p>
+<p>Log out in the app or uninstall it to remove the token, saved automations and settings from your phone. Uninstalling also deletes the bots that run on your phone and their data (export a backup first if you want to keep them). Anything you published to your bot stays in your Telegram account; you can delete it from the app or from BotFather.</p>
 
 <h2>9. Children</h2>
 <p>Servergram is not directed at children under 13.</p>
